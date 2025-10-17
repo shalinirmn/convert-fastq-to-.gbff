@@ -5,7 +5,7 @@ Here is a three-step way to convert your .fastq files into .gbff files without c
 
 
 **Assembly with SPAdes:**
-spades.py --12 NGS200_R1.fastp.fastq.gz -o spades_output
+spades.py --12 name_of_yourfile -o spades_output    #if you have a paired end file, that maeans two files per sample, write the name of them both in this single command line
 
 
 
