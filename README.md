@@ -1,5 +1,9 @@
 # convert-fastq-to-.gbff
 Here is a three-step way to convert your .fastq files into .gbff files without corrrupting the file contents, this is especially for data related to bacterial genome.
+
+
+
+
 **Assembly with SPAdes:**
 spades.py --12 NGS200_R1.fastp.fastq.gz -o spades_output
 **Annotation with Prokka:**
